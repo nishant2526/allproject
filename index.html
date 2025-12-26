@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./index.css">
+</head>
+<body style="background-color: #a855f7" >
+    <div class="ok">
+
+        <h1>
+            <span>H</span>
+            <span>E</span>
+            <span>L</span>
+            <span>L</span>
+            <span>0</span>
+            <span>!</span>
+        </h1>
+    </div>
+
+    <div class="hey">
+        
+            <form action="" onsubmit="return validate()">
+                <input type="text" placeholder="enter login" id="n1">
+                <br> 
+                <input type="number" placeholder="enter password" id="n2">
+                <br>
+                <input type="number" placeholder="enter confirm password" id="n3">
+                <br>
+                <input type="text" placeholder="enter contact" id="n4">
+                <br>
+                <a href="./submit.html"><input type="submit" value="submit"></a>
+            
+        </form>
+    </div>
+    <div class="pas">
+        gmail:xyz@gmail.com <br>
+        pas:123
+    </div>
+</body>
+<script>
+    function validate() {
+
+        l1 = "xyz@gmail.com";
+        p = 123;
+
+        const login=document.getElementById("n1").value;
+        const pass=document.getElementById("n2").value;
+        const confirm=document.getElementById("n3").value;
+        const contact=document.getElementById("n4").value;
+
+        if (login == "" || pass == "" || confirm == "" || contact == "") {
+            alert("FILL FORM PROPERLY !!!!");
+            return false;
+        }
+        if(pass != confirm)
+        {
+            alert("FILL SAME PASSWORD !!!!");
+            return false;
+        }
+        if(login===l1 && pass==p)
+            {
+
+            window.open("submit.html")
+            return true;
+            }
+            else{
+                alert("FILL REAL GMAIL ID !!!!");
+                return false;
+            }
+        
+    }
+</script>
+</html>
